@@ -38,6 +38,41 @@ async function loadContent() {
   const fullImage = lightbox.querySelector("img");
   const caption = lightbox.querySelector("#gallery-caption");
 
+  const count = lightbox.querySelector("#gallery-count");
+  const arrows = lightbox.querySelectorAll(".viewer-arrow");
+  let shown = [];
+  let position = 0;
+
+  function showPhoto(index) {
+    position = (index + shown.length) % shown.length;
+    const photo = shown[position];
+    fullImage.src = photo.src;
+    fullImage.alt = photo.alt;
+    caption.textContent = photo.title;
+    count.textContent = `${position + 1} / ${shown.length}`;
+    arrows.forEach((arrow) => { arrow.hidden = shown.length < 2; });
+    // Load the neighbours early so the next tap feels instant.
+    for (const step of [1, -1]) new Image().src = shown[(position + step + shown.length) % shown.length].src;
+  }
+
+  lightbox.querySelector(".viewer-prev").addEventListener("click", () => showPhoto(position - 1));
+  lightbox.querySelector(".viewer-next").addEventListener("click", () => showPhoto(position + 1));
+  lightbox.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") showPhoto(position - 1);
+    if (event.key === "ArrowRight") showPhoto(position + 1);
+  });
+  let touch = null;
+  lightbox.addEventListener("touchstart", (event) => {
+    touch = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  lightbox.addEventListener("touchend", (event) => {
+    if (!touch) return;
+    const across = event.changedTouches[0].clientX - touch.clientX;
+    const down = event.changedTouches[0].clientY - touch.clientY;
+    touch = null;
+    if (Math.abs(across) > 45 && Math.abs(across) > Math.abs(down) * 1.5) showPhoto(position + (across < 0 ? 1 : -1));
+  }, { passive: true });
+
   const heading = document.querySelector("#gallery-title");
   const back = document.querySelector("#gallery-back");
   const status = document.querySelector("#gallery-status");
@@ -83,7 +118,7 @@ async function loadContent() {
         grid.append(link);
       }
     } else {
-      for (const photo of categoryPhotos) {
+      for (const [index, photo] of categoryPhotos.entries()) {
         const button = document.createElement("button");
         button.type = "button";
         button.className = "gallery-card";
@@ -91,9 +126,8 @@ async function loadContent() {
         title.textContent = photo.title;
         button.append(thumbnail(photo), title);
         button.addEventListener("click", () => {
-          fullImage.src = photo.src;
-          fullImage.alt = photo.alt;
-          caption.textContent = photo.title;
+          shown = categoryPhotos;
+          showPhoto(index);
           lightbox.showModal();
         });
         grid.append(button);

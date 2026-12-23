@@ -74,8 +74,12 @@
       <dialog id="gallery-viewer" aria-labelledby="gallery-caption">
         <form method="dialog"><button type="submit" autofocus>Close</button></form>
         <figure>
-          <img alt="" />
-          <figcaption id="gallery-caption"></figcaption>
+          <div class="viewer-stage">
+            <img alt="" />
+            <button type="button" class="viewer-arrow viewer-prev" aria-label="Previous photo">&#8249;</button>
+            <button type="button" class="viewer-arrow viewer-next" aria-label="Next photo">&#8250;</button>
+          </div>
+          <figcaption><span id="gallery-caption" aria-live="polite"></span><span id="gallery-count"></span></figcaption>
         </figure>
       </dialog>
     </section>

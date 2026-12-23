@@ -198,3 +198,26 @@ footer > a:last-child { font-size: 12px; color: #d9dedb; }
   .gallery-category { aspect-ratio: 4 / 3; max-height: none; }
 }
 button.gallery-card { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; }
+
+.viewer-stage { position: relative; }
+.viewer-stage img { margin-inline: auto; }
+#gallery-viewer .viewer-arrow {
+  position: absolute;
+  top: 50%;
+  width: 48px;
+  height: 48px;
+  padding: 0 0 5px;
+  border: 0;
+  border-radius: 50%;
+  background: #101a17b8;
+  color: #fff;
+  font: 400 36px/1 "DM Sans", sans-serif;
+  transform: translateY(-50%);
+}
+#gallery-viewer .viewer-arrow:hover { background: #101a17; }
+#gallery-viewer .viewer-arrow:focus-visible { outline: 3px solid #fff; outline-offset: -5px; }
+#gallery-viewer .viewer-arrow[hidden] { display: none; }
+.viewer-prev { left: 8px; }
+.viewer-next { right: 8px; }
+#gallery-viewer figcaption { display: flex; justify-content: space-between; gap: 16px; }
+#gallery-count { white-space: nowrap; opacity: .7; }
