@@ -83,8 +83,8 @@ function validate(data, current) {
       links[key] = webUrl(data.links[key]);
     }
   }
-  if (!Array.isArray(data.gallery) || data.gallery.length > 30) {
-    throw new Error("The gallery supports up to 30 photos.");
+  if (!Array.isArray(data.gallery) || data.gallery.length > 100) {
+    throw new Error("The gallery supports up to 100 photos.");
   }
   return {
     links,
