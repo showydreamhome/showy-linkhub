@@ -61,6 +61,10 @@ async function loadContent() {
     if (event.key === "ArrowLeft") showPhoto(position - 1);
     if (event.key === "ArrowRight") showPhoto(position + 1);
   });
+  // A tap on the dark area around the photo closes it.
+  lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox) lightbox.close();
+  });
   let touch = null;
   lightbox.addEventListener("touchstart", (event) => {
     touch = event.touches.length === 1 ? event.touches[0] : null;
