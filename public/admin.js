@@ -72,7 +72,7 @@ function refreshPhotos() {
     button.textContent = `${GALLERY_CATEGORIES[button.dataset.category]} (${count})`;
     button.setAttribute("aria-pressed", String(button.dataset.category === activeCategory));
   }
-  fileInput.disabled = busy || photos.children.length >= 30;
+  fileInput.disabled = busy || photos.children.length >= 100;
   dropZone.setAttribute("aria-disabled", String(fileInput.disabled));
 }
 
@@ -146,8 +146,8 @@ async function uploadPhotos(files) {
   const errors = [];
   let uploaded = 0;
   for (const file of files) {
-    if (photos.children.length >= 30) {
-      errors.push("The gallery supports up to 30 photos.");
+    if (photos.children.length >= 100) {
+      errors.push("The gallery supports up to 100 photos.");
       break;
     }
     uploadStatus.textContent = `Uploading ${file.name}…`;
