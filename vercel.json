@@ -2,5 +2,9 @@
   "framework": null,
   "outputDirectory": "public",
   "rewrites": [{ "source": "/admin", "destination": "/admin.html" }],
-  "functions": { "api/[...path].mjs": { "includeFiles": "public/content.json" } }
+  "functions": {
+    "api/[...path].mjs": { "includeFiles": "public/content.json" },
+    "api/admin/upload.mjs": { "includeFiles": "public/content.json" },
+    "api/admin/enquiries.mjs": { "includeFiles": "public/content.json" }
+  }
 }
