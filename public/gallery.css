@@ -262,3 +262,5 @@ html:has(#gallery-viewer[open]), html:has(#gallery-viewer[open]) body { overflow
   #gallery-viewer .viewer-prev { left: 28px; }
   #gallery-viewer .viewer-next { right: 28px; }
 }
+
+.gallery-note { max-width: 1320px; margin: 18px auto 0; font-size: 15px; opacity: .8; }
