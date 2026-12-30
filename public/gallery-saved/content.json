@@ -1,0 +1,454 @@
+{
+ "intro": "Explore our work, meet us online and begin your interior journey—all in one place.",
+ "links": {
+  "phone": "tel:+919740925180",
+  "office": "https://maps.app.goo.gl/mBZkdHJLZuXtGBaH7",
+  "reviews": "https://www.google.com/maps/place/Showy+Dream+Home+Solutions/@13.2319665,77.687969,15z/data=!4m8!3m7!1s0x3bae1d8aea4629d1:0xd2fbf9124e42f1a0!8m2!3d13.2329965!4d77.6953447!9m1!1b1!16s%2Fg%2F11fmd6565c?entry=ttu&g_ep=EgoyMDI2MDYxMy4wIKXMDSoASAFQAw%3D%3D",
+  "website": "https://showydreamhome.com/",
+  "youtube": "https://www.youtube.com/@ShowyDreamhomeSolution",
+  "facebook": "https://www.facebook.com/showy.dreamhome.5",
+  "whatsapp": "https://wa.me/919740925180",
+  "instagram": "https://www.instagram.com/showydreamhome/",
+  "experience": "https://maps.app.goo.gl/XgGoyFMv5C8L2zz47"
+ },
+ "stats": {
+  "years": 12,
+  "interiors": 1800,
+  "rating": 4.9,
+  "constructions": 72
+ },
+ "contact": {
+  "officeAddress": "shop number-1, Cross Gate, House of Hiranandani, Bengaluru, Karnataka 562110.",
+  "experienceDetails": "Meet our team, view full-size displays and discover materials made for your home."
+ },
+ "gallery": [
+  {
+   "category": "living",
+   "alt": "Contemporary living room interior",
+   "src": "hero-interior.png",
+   "title": "Living room inspiration"
+  },
+  {
+   "category": "living",
+   "alt": "Living area 2",
+   "src": "gallery-saved/42a47068-a5a1-40ba-a79c-c8a3588b9be3.jpg",
+   "title": "Living area 2"
+  },
+  {
+   "category": "exteriors",
+   "alt": "Exterior 1",
+   "src": "gallery-saved/592a5f2f-2603-4c4e-86e8-6cb708d4cec2.jpg",
+   "title": "Exterior 1"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom 1",
+   "src": "gallery-saved/98f3ec51-6ab7-487d-a2cb-4ca23575f9e4.jpg",
+   "title": "Bedroom 1"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom 2",
+   "src": "gallery-saved/beee6cd7-9d8f-4c5a-83f3-1d2c5da9d308.jpg",
+   "title": "Bedroom 2"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom 3",
+   "src": "gallery-saved/83c1cc8d-34a9-4c5e-8ebc-a807e65236ec.jpg",
+   "title": "Bedroom 3"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom 4",
+   "src": "gallery-saved/9849fc9e-c234-4a83-a02f-618381461be9.jpg",
+   "title": "Bedroom 4"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom 5",
+   "src": "gallery-saved/f4f63b52-9752-41a0-a9ff-91589da28ae1.jpg",
+   "title": "Bedroom 5"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom 6",
+   "src": "gallery-saved/0c2f39d7-5226-4744-bb18-ddf6d90590bd.jpg",
+   "title": "Bedroom 6"
+  },
+  {
+   "category": "living",
+   "alt": "Living area 3",
+   "src": "gallery-saved/a10f413b-30c2-4e58-8f81-01c6358d5a00.jpg",
+   "title": "Living area 3"
+  },
+  {
+   "category": "kitchen",
+   "alt": "Kitchen 1",
+   "src": "gallery-saved/c80f131c-59e1-41ed-95e5-7126c15718ac.jpg",
+   "title": "Kitchen 1"
+  },
+  {
+   "category": "kitchen",
+   "alt": "Kitchen 2",
+   "src": "gallery-saved/3a47104a-9970-4402-b6e0-31151d1bb413.jpg",
+   "title": "Kitchen 2"
+  },
+  {
+   "category": "kitchen",
+   "alt": "Kitchen 3",
+   "src": "gallery-saved/1867c3e3-9b81-49d0-96f0-c3d9f5d0961d.jpg",
+   "title": "Kitchen 3"
+  },
+  {
+   "category": "exteriors",
+   "alt": "Exterior 2",
+   "src": "gallery-saved/2a29d03d-bb3e-458f-85e0-d4fc016fc308.jpg",
+   "title": "Exterior 2"
+  },
+  {
+   "category": "living",
+   "alt": "Living area 4",
+   "src": "gallery-saved/39dbdf80-fef3-4411-8166-48d2b59345d3.jpg",
+   "title": "Living area 4"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom 7",
+   "src": "gallery-saved/28adc38d-aaf7-4656-9d9c-15d142d4c72d.jpg",
+   "title": "Bedroom 7"
+  },
+  {
+   "category": "exteriors",
+   "alt": "Exterior 3",
+   "src": "gallery-saved/a5e4b694-10de-4842-9706-6729df558e0d.jpg",
+   "title": "Exterior 3"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom 8",
+   "src": "gallery-saved/9bb4accc-9c65-4e54-a375-d60c53cdbdd8.jpg",
+   "title": "Bedroom 8"
+  },
+  {
+   "category": "living",
+   "alt": "Living area 5",
+   "src": "gallery-saved/9eb86727-dde0-412a-8a0c-f6386a4c435b.jpg",
+   "title": "Living area 5"
+  },
+  {
+   "category": "living",
+   "alt": "Living area 6",
+   "src": "gallery-saved/3bac2f11-7dcc-428f-b532-30159fc0360a.jpg",
+   "title": "Living area 6"
+  },
+  {
+   "category": "exteriors",
+   "alt": "Exterior 4",
+   "src": "gallery-saved/52339e79-b1ce-4dae-a9ae-16f787b4ff2d.jpg",
+   "title": "Exterior 4"
+  },
+  {
+   "category": "living",
+   "alt": "Cream living room",
+   "src": "gallery-saved/f9a90df2-0ba1-470c-9161-6a21350ccbd5.jpg",
+   "title": "Cream living room"
+  },
+  {
+   "category": "living",
+   "alt": "TV unit with wood storage",
+   "src": "gallery-saved/e479f963-f3ae-4276-9c21-f2822455401e.jpg",
+   "title": "TV unit with wood storage"
+  },
+  {
+   "category": "living",
+   "alt": "Living room with bar unit",
+   "src": "gallery-saved/0db727a8-4d56-4633-9853-17f391c96643.jpg",
+   "title": "Living room with bar unit"
+  },
+  {
+   "category": "kitchen",
+   "alt": "Cream kitchen with warm lights",
+   "src": "gallery-saved/d59ac694-b72d-41cd-aa00-fb851dc97584.jpg",
+   "title": "Cream kitchen with warm lights"
+  },
+  {
+   "category": "kitchen",
+   "alt": "Cream kitchen hob side",
+   "src": "gallery-saved/d93e8c8c-ce45-48bd-a929-23bac06c89be.jpg",
+   "title": "Cream kitchen hob side"
+  },
+  {
+   "category": "kitchen",
+   "alt": "Cream kitchen cooking area",
+   "src": "gallery-saved/72a7b3aa-1310-480b-afea-930832a24fb8.jpg",
+   "title": "Cream kitchen cooking area"
+  },
+  {
+   "category": "kitchen",
+   "alt": "Cream kitchen with tall unit",
+   "src": "gallery-saved/674be560-d846-4ac2-a09b-00d7fa3ee3cb.jpg",
+   "title": "Cream kitchen with tall unit"
+  },
+  {
+   "category": "kitchen",
+   "alt": "Blue and white kitchen",
+   "src": "gallery-saved/e826ae6d-8199-444e-9314-ded838cb8060.jpg",
+   "title": "Blue and white kitchen"
+  },
+  {
+   "category": "kitchen",
+   "alt": "Blue kitchen with pattern tiles",
+   "src": "gallery-saved/4942c1ee-9743-467e-bd51-0f3a77d4a048.jpg",
+   "title": "Blue kitchen with pattern tiles"
+  },
+  {
+   "category": "kitchen",
+   "alt": "White and wood kitchen",
+   "src": "gallery-saved/ebe65f7c-538a-4fb2-b716-9d83e818c6cf.jpg",
+   "title": "White and wood kitchen"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Master bedroom with lit bed",
+   "src": "gallery-saved/1ac58c0b-6650-4f0f-aad9-47bdffcf8a70.jpg",
+   "title": "Master bedroom with lit bed"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Master bedroom with dresser",
+   "src": "gallery-saved/61784336-c3d2-4bc7-97d0-4fdeff9a4544.jpg",
+   "title": "Master bedroom with dresser"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Grey bedroom with bay window",
+   "src": "gallery-saved/2271ca92-0675-42ad-8371-f423fc048637.jpg",
+   "title": "Grey bedroom with bay window"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bay window seat",
+   "src": "gallery-saved/b5cff3e3-4389-4fae-b6fa-6cbedbc21599.jpg",
+   "title": "Bay window seat"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom with wood floor",
+   "src": "gallery-saved/c8519cd0-e3b2-4b19-9811-f3bc395c1db3.jpg",
+   "title": "Bedroom with wood floor"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom drawers and mirror",
+   "src": "gallery-saved/5816e9f5-d6d1-44b2-b955-7a444bd2b62d.jpg",
+   "title": "Bedroom drawers and mirror"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom with curtains and shelves",
+   "src": "gallery-saved/aa289d99-d326-49e2-9a57-2d6effaec71d.jpg",
+   "title": "Bedroom with curtains and shelves"
+  },
+  {
+   "category": "wardrobes",
+   "alt": "Charcoal wardrobe with arched mirror",
+   "src": "gallery-saved/991dd8d1-5b40-4245-84e3-3fd2842d1b23.jpg",
+   "title": "Charcoal wardrobe with arched mirror"
+  },
+  {
+   "category": "wardrobes",
+   "alt": "Sliding wardrobe with lights",
+   "src": "gallery-saved/c097a62e-8fdc-4fef-bc2e-d33754c50330.jpg",
+   "title": "Sliding wardrobe with lights"
+  },
+  {
+   "category": "wardrobes",
+   "alt": "Wood and white wardrobe with study table",
+   "src": "gallery-saved/90264f99-d4af-4bc6-89c4-845146582e93.jpg",
+   "title": "Wood and white wardrobe with study table"
+  },
+  {
+   "category": "wardrobes",
+   "alt": "Wood and white sliding wardrobe",
+   "src": "gallery-saved/b5f36041-9870-4ce5-96d1-1d87e41f1028.jpg",
+   "title": "Wood and white sliding wardrobe"
+  },
+  {
+   "category": "wardrobes",
+   "alt": "Stone finish wardrobe",
+   "src": "gallery-saved/ac8c9854-3410-40d4-9793-8b6d2e743598.jpg",
+   "title": "Stone finish wardrobe"
+  },
+  {
+   "category": "wardrobes",
+   "alt": "Blue and white wardrobe",
+   "src": "gallery-saved/4a9013f3-8619-4879-a37e-1dae25190fde.jpg",
+   "title": "Blue and white wardrobe"
+  },
+  {
+   "category": "dining",
+   "alt": "Dining area with crockery unit",
+   "src": "gallery-saved/4692dbbf-8dec-40f1-8517-108f7eb8fc49.jpg",
+   "title": "Dining area with crockery unit"
+  },
+  {
+   "category": "dining",
+   "alt": "Under stair display cabinet",
+   "src": "gallery-saved/458e2c8f-7ece-464f-9512-5b6cc811ab24.jpg",
+   "title": "Under stair display cabinet"
+  },
+  {
+   "category": "dining",
+   "alt": "Under stair storage",
+   "src": "gallery-saved/04e0b843-3575-4f7e-9237-387e06ff9f2c.jpg",
+   "title": "Under stair storage"
+  },
+  {
+   "category": "dining",
+   "alt": "Hall with crockery unit",
+   "src": "gallery-saved/3f2abf06-f802-4479-99ee-d99e1b0e5c56.jpg",
+   "title": "Hall with crockery unit"
+  },
+  {
+   "category": "exteriors",
+   "alt": "Covered terrace at dusk",
+   "src": "gallery-saved/de903926-6a6d-4222-a771-e55975bf5a3b.jpg",
+   "title": "Covered terrace at dusk"
+  },
+  {
+   "category": "living",
+   "alt": "Double height TV wall",
+   "src": "gallery-saved/44adb9f5-1b9b-474f-9194-16c373ad8556.jpg",
+   "title": "Double height TV wall"
+  },
+  {
+   "category": "living",
+   "alt": "Entrance foyer with mirror",
+   "src": "gallery-saved/5522b128-b428-4802-ac39-1aca39e99994.jpg",
+   "title": "Entrance foyer with mirror"
+  },
+  {
+   "category": "living",
+   "alt": "Entrance with stone wall",
+   "src": "gallery-saved/b7c71a15-bf74-4852-9146-f8b194ae1d4a.jpg",
+   "title": "Entrance with stone wall"
+  },
+  {
+   "category": "living",
+   "alt": "TV wall with wood shelves",
+   "src": "gallery-saved/0c018bda-38a5-44a6-9216-833608c0b6e3.jpg",
+   "title": "TV wall with wood shelves"
+  },
+  {
+   "category": "living",
+   "alt": "Wood wall unit with shelves",
+   "src": "gallery-saved/f30fc81b-5035-4c21-8e62-597f62cb59c5.jpg",
+   "title": "Wood wall unit with shelves"
+  },
+  {
+   "category": "living",
+   "alt": "Designer ceiling with lights",
+   "src": "gallery-saved/3499881a-c045-4269-ab31-8ca5557c0a1b.jpg",
+   "title": "Designer ceiling with lights"
+  },
+  {
+   "category": "kitchen",
+   "alt": "White and walnut kitchen",
+   "src": "gallery-saved/353f37f5-05e3-4693-bf6f-076a5e08202f.jpg",
+   "title": "White and walnut kitchen"
+  },
+  {
+   "category": "kitchen",
+   "alt": "Lavender and white kitchen",
+   "src": "gallery-saved/4247941f-7fbf-4524-9c9a-d3feff36db66.jpg",
+   "title": "Lavender and white kitchen"
+  },
+  {
+   "category": "wardrobes",
+   "alt": "White wardrobe with arches",
+   "src": "gallery-saved/d183e68f-0056-4f80-9b1d-bacb8ee6cc65.jpg",
+   "title": "White wardrobe with arches"
+  },
+  {
+   "category": "wardrobes",
+   "alt": "Marble finish sliding wardrobe",
+   "src": "gallery-saved/4a0bccf1-8d53-4a7c-b154-b1bfd0d77153.jpg",
+   "title": "Marble finish sliding wardrobe"
+  },
+  {
+   "category": "wardrobes",
+   "alt": "White and walnut sliding wardrobe",
+   "src": "gallery-saved/4af674a6-3d5e-4dc3-b4e5-cd0a660fa590.jpg",
+   "title": "White and walnut sliding wardrobe"
+  },
+  {
+   "category": "wardrobes",
+   "alt": "Walnut wardrobe with study shelf",
+   "src": "gallery-saved/5eaba26e-4409-4542-943b-cc763a5a38f3.jpg",
+   "title": "Walnut wardrobe with study shelf"
+  },
+  {
+   "category": "exteriors",
+   "alt": "Glass balcony with garden view",
+   "src": "gallery-saved/52858b70-d082-4baf-808b-77949846a07e.jpg",
+   "title": "Glass balcony with garden view"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Blue bedroom with arches",
+   "src": "gallery-saved/7e96eaeb-3ff7-4e89-8385-2f5b8d5e606e.jpg",
+   "title": "Blue bedroom with arches"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Blue bedroom with curtains",
+   "src": "gallery-saved/0ca4d4ad-2eea-48ed-adb0-eb5105d829b2.jpg",
+   "title": "Blue bedroom with curtains"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Blue bedroom with sofa",
+   "src": "gallery-saved/a8c21b30-3be8-4d09-ab0b-3d139ce70fa9.jpg",
+   "title": "Blue bedroom with sofa"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Dresser with round mirror",
+   "src": "gallery-saved/62b75c29-8d3e-4075-9da9-c3a14ca4533f.jpg",
+   "title": "Dresser with round mirror"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Green panel bedroom",
+   "src": "gallery-saved/807dd483-4943-4466-85fa-f392f17e31ad.jpg",
+   "title": "Green panel bedroom"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Dresser with lit mirror",
+   "src": "gallery-saved/8b559678-4cc6-4f26-abdf-e7cab62ae7a4.jpg",
+   "title": "Dresser with lit mirror"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Teal bedroom with wardrobe",
+   "src": "gallery-saved/874bfe55-8aa9-4fcf-ae71-09cc09642001.jpg",
+   "title": "Teal bedroom with wardrobe"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Teal wall with cushioned headboard",
+   "src": "gallery-saved/e10957f6-f7dc-45b5-97a5-b7acf72de843.jpg",
+   "title": "Teal wall with cushioned headboard"
+  },
+  {
+   "category": "bedroom",
+   "alt": "Bedroom ceiling with light lines",
+   "src": "gallery-saved/a18db533-5363-4b67-a1f0-61109210aecc.jpg",
+   "title": "Bedroom ceiling with light lines"
+  }
+ ],
+ "headline": "Your dream home.",
+ "highlight": "One click away."
+}
