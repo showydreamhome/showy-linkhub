@@ -10,7 +10,9 @@ async function loadContent() {
     // Static deployments use the bundled content.
   }
   if (!response?.ok || !response.headers.get("content-type")?.includes("application/json")) {
-    response = await fetch("content.json");
+    // The photo storage is not answering: show the saved copy of the gallery.
+    response = await fetch("gallery-saved/content.json").catch(() => null);
+    if (!response?.ok) response = await fetch("content.json");
   }
   if (!response.ok) throw new Error("Content is unavailable.");
   content = await response.json();
