@@ -1,6 +1,7 @@
 {
   "framework": null,
   "outputDirectory": "public",
+  "crons": [{ "path": "/api/content", "schedule": "30 2 * * *" }],
   "rewrites": [{ "source": "/admin", "destination": "/admin.html" }],
   "functions": {
     "api/[...path].mjs": { "includeFiles": "public/content.json" },
